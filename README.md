@@ -62,3 +62,4 @@ Start on an aux return, not the insert, and set the mix knob closer to the dry s
 Softube and Tape Echoes are trademarks of Softube AB. This page is an independent overview and is not affiliated with or endorsed by the vendor. Behaviour can vary by version, so check the official documentation for current details.
 
 <!-- m:241357c0c6 -->
+
